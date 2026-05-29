@@ -1,4 +1,6 @@
 # ipas-ai
+```mermaid
+
 sequenceDiagram
     autonumber
     actor Engineer as 運維工程師 / PM
