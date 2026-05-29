@@ -24,8 +24,8 @@ jobs:
 
     - name: 🏗️ 3. 進行 Java 程式碼編譯檢查 (Compile)
       run: |
-        echo "=== 開始編譯 Test.java ==="
-        javac Test.java
+        echo "=== 開始編譯 TabbedPaneExample.java ==="
+        javac TabbedPaneExample.java
         echo "=== 編譯成功！沒有語法錯誤 ==="
 
     - name: 🏃 4. 自動試執行 Java 程式 (Run)
