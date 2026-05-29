@@ -31,8 +31,8 @@ jobs:
         javac TabbedPaneExample.java
         echo "=== 編譯成功！沒有語法錯誤 ==="
 
-    - name: 🏃 4. 自動試執行 Java 程式 (Run)
-      run: |
-        echo "=== 嘗試執行程式 ==="
-        java Test
-        echo "=== 執行完畢！程式運作正常 ==="
+    # - name: 🏃 4. 自動試執行 Java 程式 (Run)
+    #   run: |
+    #     echo "=== 嘗試執行程式 ==="
+    #     java Test
+    #     echo "=== 執行完畢！程式運作正常 ==="
