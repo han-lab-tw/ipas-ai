@@ -1,0 +1,31 @@
+name: 🐍 Python 智慧模組自動語法檢查
+
+# 🎯 聰明的觸發條件：只有當 python 資料夾裡面的檔案、或是這個 yml 本身被改動時，才需要跑檢查！
+on:
+  push:
+    paths:
+      - 'python/**'
+      - '.github/workflows/python-ci.yml'
+  pull_request:
+    paths:
+      - 'python/**'
+      - '.github/workflows/python-ci.yml'
+
+jobs:
+  python-syntax-check:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: 🚀 1. 複製專案原始碼到雲端主機
+      uses: actions/checkout@v4
+
+    - name: 🐍 2. 安裝與配置 Python 3.10 環境
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.10'
+
+    - name: 🔍 3. 針對 python 資料夾進行全量語法掃描
+      run: |
+        echo "=== 開始檢查 Python 語法 ==="
+        python -m compileall ./python
+        echo "=== 檢查完畢！所有 Python 檔案語法正確 ==="
