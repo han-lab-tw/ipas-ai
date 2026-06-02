@@ -45,3 +45,5 @@ public class TabbedPaneExample {
 		new TabbedPaneExample();
 	}
 }
+
+// 這是測試防護鎖
