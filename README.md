@@ -4,8 +4,8 @@
 sequenceDiagram
     autonumber
     actor Engineer as 運維工程師 / PM
-    participant Linux as 邊緣端: Linux主機(手提箱)
-    participant Phone as 三星受測手機
+    participant Linux as 邊緣端: Linux主機
+    participant Phone as 受測手機/平板電腦
     participant TS as 網路層: Tailscale安全通道
     participant SB as 中樞層: Java Spring Boot
     participant DB as 數據層: 異質資料庫 (SQLite/GCP)
